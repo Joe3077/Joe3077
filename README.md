@@ -1,71 +1,178 @@
-# Hi, I'm Youssef Ahmed 👋
+<div align="center">
 
-### Aspiring Data Analyst · BIS Student · Egypt 🇪🇬
+# 👋 Hi, I'm Youssef
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=B983FF&center=true&vCenter=true&width=600&lines=Data+Analyst+%F0%9F%93%8A;SQL+%7C+Excel+%7C+Power+BI;Turning+Raw+Data+Into+Decisions;Open+to+Junior+Analyst+Roles)](https://git.io/typing-svg)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=A020F0&center=true&vCenter=true&multiline=true&repeat=false&width=600&height=100&lines=Data+Analyst+%F0%9F%93%8A;Turning+Data+into+Business+Decisions" alt="Typing SVG" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-6a0dad?style=for-the-badge&logo=linkedin&logoColor=white)](https://REPLACE_WITH_LINKEDIN_URL)
-[![Open to Work](https://img.shields.io/badge/OPEN_TO_WORK-6a0dad?style=for-the-badge&logo=handshake&logoColor=white)](https://REPLACE_WITH_LINKEDIN_URL)
+<img src="https://img.shields.io/badge/Status-Open_To_Work-00C853?style=for-the-badge&logo=briefcase&logoColor=white" alt="Open to work" />
+<img src="https://img.shields.io/badge/Location-Egypt%20%F0%9F%87%BB%F0%9F%87%AB-181717?style=for-the-badge&logo=google-maps&logoColor=white" alt="Location" />
+<img src="https://img.shields.io/badge/Focus-SQL%20%7C%20Power%20BI%20%7C%20Python-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Focus" />
+
+</div>
 
 ---
 
-## 👨‍💻 About Me
+## 🚀 About Me
 
-```js
-const youssefAhmed = {
-  name: "Youssef Ahmed",
-  location: "Egypt 🇪🇬",
-  role: "Aspiring Data Analyst",
-  education: "Business Information Systems (BIS) student",
-  stack: ["SQL", "Python", "Excel", "Power BI"],
-  focus: ["Dashboards", "Business reporting", "Data cleaning", "Data storytelling"],
-};
-```
+🎯 **Aspiring Junior Data Analyst** passionate about turning raw data into actionable business insights.
 
-I'm a BIS student building real skills in SQL, Power BI, Excel, and Python — not just watching tutorials. I already shipped **AL JOE PHONE**, a full desktop shop management system, and now I'm applying that same hands-on approach to data analytics.
+- 🔍 Currently focused on **SQL, Power BI, and Python (Pandas/NumPy)**
+- 📚 Studying **Business Information Systems (BIS)**
+- 💼 **Open to Junior Data Analyst opportunities** — Remote / Hybrid / Egypt
+- 🌱 Learning every day, building every week
+- 🌍 Languages: Arabic (native) · English (professional working)
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Languages**
-[![SQL](https://img.shields.io/badge/SQL-6a0dad?style=for-the-badge&logo=postgresql&logoColor=white)]() [![Python](https://img.shields.io/badge/Python-6a0dad?style=for-the-badge&logo=python&logoColor=white)]()
+<div align="center">
 
-**Analytics Tools**
-[![Excel](https://img.shields.io/badge/Excel-6a0dad?style=for-the-badge&logo=microsoftexcel&logoColor=white)]() [![Power BI](https://img.shields.io/badge/Power_BI-6a0dad?style=for-the-badge&logo=powerbi&logoColor=white)]()
+### 💻 Languages & Query
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=ffdd54)
 
-**Libraries**
-[![Pandas](https://img.shields.io/badge/Pandas-6a0dad?style=for-the-badge&logo=pandas&logoColor=white)]() [![NumPy](https://img.shields.io/badge/NumPy-6a0dad?style=for-the-badge&logo=numpy&logoColor=white)]() [![Matplotlib](https://img.shields.io/badge/Matplotlib-6a0dad?style=for-the-badge&logo=plotly&logoColor=white)]()
+### 📊 Analytics & Visualization
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
 
-**Tools**
-[![Git](https://img.shields.io/badge/Git-6a0dad?style=for-the-badge&logo=git&logoColor=white)]() [![VS Code](https://img.shields.io/badge/VS_Code-6a0dad?style=for-the-badge&logo=visualstudiocode&logoColor=white)]()
+### 🔧 Tools & Platforms
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
----
-
-## 🚀 Featured Project
-
-| Project | Description | Stack |
-|---|---|---|
-| **[AL JOE PHONE 📱](https://github.com/Joe3077/al-joe-phone-management-system)** | Full desktop POS & inventory system built solo for a mobile phone shop | Electron.js · SQLite · Chart.js |
+</div>
 
 ---
 
 ## 📊 GitHub Stats
 
-<p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Joe3077&show_icons=true&theme=radical&hide_border=true&count_private=true"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Joe3077&layout=compact&theme=radical&hide_border=true"/>
-</p>
+<div align="center">
 
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Joe3077&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FF6B6B&area=true&hide_border=true" width="90%"/>
-</p>
+<img src="https://github-readme-stats.vercel.app/api?username=Joe3077&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" height="170" />
+<img src="https://streak-stats.demolab.com/?user=Joe3077&theme=radical&hide_border=true" alt="GitHub Streak" height="170" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Joe3077&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Top Languages" height="170" />
+
+</div>
 
 ---
 
-## 📬 Get In Touch
+## 🏆 Featured Projects
 
-[![Email](https://img.shields.io/badge/Email-6a0dad?style=for-the-badge&logo=gmail&logoColor=white)](mailto:REPLACE_WITH_EMAIL)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-6a0dad?style=for-the-badge&logo=linkedin&logoColor=white)](https://REPLACE_WITH_LINKEDIN_URL)
+<div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=Joe3077&color=6a0dad&style=for-the-badge&label=PROFILE+VIEWS)
+| 📱 **AL JOE PHONE** | 📊 **Data Portfolio Hub** | 🗄️ **SQL Practice Repo** |
+|:---:|:---:|:---:|
+| Mobile shop management with sales analytics | Central portfolio of dashboards & notebooks | SQL queries, CTEs, window functions |
+| `SQL` `Power BI` `Analytics` | `README` `Portfolio` | `SQL` `PostgreSQL` `MySQL` |
+| [View repo →](https://github.com/Joe3077/al-joe-phone-management-system) | [View repo →](https://github.com/Joe3077/data-analyst-portfolio) | [View repo →](https://github.com/Joe3077/sql-analytics) |
+
+| 📈 **Power BI Dashboards** | 📋 **Excel Analytics** | 🐍 **Python for Data** |
+|:---:|:---:|:---:|
+| Interactive sales & KPI dashboards | Pivot tables, VLOOKUP, what-if analysis | Pandas cleaning + Matplotlib charts |
+| `Power BI` `DAX` | `Excel` `Pivot Tables` | `Python` `Pandas` |
+| [View repo →](https://github.com/Joe3077/power-bi-dashboards) | [View repo →](https://github.com/Joe3077/excel-analytics) | [View repo →](#) |
+
+</div>
+
+> 💡 **Each project tells a story:** What the data was → what I found → what tools I used → what the business learned. Check pinned repositories below for the full write-ups!
+
+---
+
+## 📚 Currently Learning
+
+- 🔄 **Advanced SQL** – Window Functions, CTEs, Query Optimization
+- 🔄 **Power BI DAX** – Time intelligence, advanced measures
+- 🔄 **Python for Data Analysis** – Pandas pipelines, Matplotlib/Seaborn
+- 🔄 **Statistics** – Hypothesis testing, A/B testing fundamentals
+
+---
+
+## 🎓 Education & Certifications
+
+- 🎓 **B.Sc. Business Information Systems** — *(University · Expected 20XX)*
+- 📜 Add certifications here as you earn them (Google Data Analytics, Microsoft PL-300, etc.)
+
+---
+
+## 🎯 6-Month Goal
+
+> **Land my first Junior Data Analyst role** by shipping 3+ strong portfolio projects, mastering SQL + Power BI, and sharpening my business storytelling.
+
+---
+
+## 💡 What I Bring to the Table
+
+| ✅ Strength | 📝 Evidence |
+|---|---|
+| **Real Project Experience** | Built AL JOE PHONE — end-to-end management system with analytics |
+| **Business Mindset** | BIS student who connects numbers to decisions, not just charts |
+| **SQL Foundations** | Comfortable with JOINs, aggregations, and subqueries |
+| **Data Visualization** | Building dashboards in Power BI that answer real business questions |
+| **Fast Learner** | Picked up Python basics in weeks; constantly shipping new work |
+
+---
+
+## 📈 Activity Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Joe3077&theme=react-dark&hide_border=true&area=true" alt="Activity Graph" />
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Joe3077/Joe3077/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+
+</div>
+
+---
+
+## 💬 Quote That Drives Me
+
+<div align="center">
+
+> *"Without data, you're just another person with an opinion."*
+> — **W. Edwards Deming**
+
+</div>
+
+---
+
+## 📫 Let's Connect
+
+<div align="center">
+
+**I'm actively looking for Junior Data Analyst opportunities — let's talk!**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
+[![Email](https://img.shields.io/badge/Email-Drop_a_Line-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+
+</div>
+
+---
+
+<div align="center">
+
+### 👀 Profile Views
+
+<img src="https://komarev.com/ghpvc/?username=Joe3077&color=blueviolet&style=for-the-badge" alt="Profile Views" />
+
+### ⏰ Last Updated
+
+`July 2026`
+
+---
+
+**⭐ If my work resonates with you, consider starring my repos — it means a lot!**
+
+</div>
