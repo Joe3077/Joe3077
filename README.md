@@ -2,11 +2,11 @@
 
 # 👋 Hi, I'm Youssef
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=A020F0&center=true&vCenter=true&multiline=true&repeat=false&width=600&height=100&lines=Data+Analyst+%F0%9F%93%8A;Turning+Data+into+Business+Decisions" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=A020F0&center=true&vCenter=true&multiline=true&repeat=false&width=600&height=100&lines=Learning+Data+Analysis+%F0%9F%93%8A;Building+My+First+Portfolio;One+Project+at+a+Time" alt="Typing SVG" />
 
-<img src="https://img.shields.io/badge/Status-Open_To_Work-00C853?style=for-the-badge&logo=briefcase&logoColor=white" alt="Open to work" />
+<img src="https://img.shields.io/badge/Stage-Learning-blueviolet?style=for-the-badge&logo=bookstack&logoColor=white" alt="Learning stage" />
 <img src="https://img.shields.io/badge/Location-Egypt%20%F0%9F%87%BB%F0%9F%87%AB-181717?style=for-the-badge&logo=google-maps&logoColor=white" alt="Location" />
-<img src="https://img.shields.io/badge/Focus-SQL%20%7C%20Power%20BI%20%7C%20Python-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Focus" />
+<img src="https://img.shields.io/badge/Goal-Junior+Data+Analyst-00C853?style=for-the-badge&logo=target&logoColor=white" alt="Goal" />
 
 </div>
 
@@ -14,38 +14,54 @@
 
 ## 🚀 About Me
 
-🎯 **Aspiring Junior Data Analyst** passionate about turning raw data into actionable business insights.
+🎓 **BIS student** starting my data analysis journey from scratch.
 
-- 🔍 Currently focused on **SQL, Power BI, and Python (Pandas/NumPy)**
-- 📚 Studying **Business Information Systems (BIS)**
-- 💼 **Open to Junior Data Analyst opportunities** — Remote / Hybrid / Egypt
-- 🌱 Learning every day, building every week
-- 🌍 Languages: Arabic (native) · English (professional working)
+- 📚 Currently learning **SQL, Excel, and Power BI** (week 1 of my roadmap)
+- 🛠️ Building my first portfolio projects — one small project at a time
+- 🎯 Long-term goal: **Junior Data Analyst** within 12-18 months
+- 🌍 Languages: Arabic (native) · English (working)
+- 💡 I believe in learning in public — this profile is my transparent journey
+
+> ⚠️ **Honest note:** I'm a beginner. The projects below are learning projects, not polished case studies. I'm building my skills step by step and documenting the process here.
 
 ---
 
-## 🛠️ Tech Stack
+## 📚 My Learning Path
+
+| Phase | Focus | Status |
+|---|---|---|
+| **Phase 1** (months 1-2) | SQL fundamentals + Excel basics | 🟢 Starting now |
+| **Phase 2** (months 3-4) | Power BI dashboards + first real project | ⏳ Planned |
+| **Phase 3** (months 5-7) | Python (Pandas, NumPy) + statistics | ⏳ Planned |
+| **Phase 4** (months 8-12) | Portfolio polish + job applications | ⏳ Planned |
+
+### Current focus (this month)
+- 📖 SQL: `SELECT`, `WHERE`, `JOIN`, `GROUP BY`, aggregations
+- 📖 Excel: pivot tables, VLOOKUP/XLOOKUP, basic charts
+- 📖 Spaced-repetition practice on HackerRank / Mode Analytics SQL
+
+---
+
+## 🛠️ Tools I'm Learning
 
 <div align="center">
 
 ### 💻 Languages & Query
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=ffdd54)
+![SQL](https://img.shields.io/badge/SQL-Learning-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-Planned-3776AB?style=for-the-badge&logo=python&logoColor=ffdd54)
 
 ### 📊 Analytics & Visualization
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-Learning-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-Planned-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
-### 🔧 Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+### 🔧 Tools
+![Git](https://img.shields.io/badge/Git-Learning-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-Learning-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-Learning-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 </div>
+
+> 🎨 I use `Learning` vs `Planned` labels on badges to show what's active vs what's coming next.
 
 ---
 
@@ -55,65 +71,54 @@
 
 <img src="https://github-readme-stats.vercel.app/api?username=Joe3077&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" height="170" />
 <img src="https://streak-stats.demolab.com/?user=Joe3077&theme=radical&hide_border=true" alt="GitHub Streak" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Joe3077&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Top Languages" height="170" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Joe3077&layout=compact&theme=radical&hide_border=true&langs_count=6" alt="Top Languages" height="170" />
 
 </div>
 
 ---
 
-## 🏆 Featured Projects
+## 🧪 Learning Projects
+
+These are **work-in-progress learning projects**, not finished case studies.
 
 <div align="center">
 
-| 📱 **AL JOE PHONE** | 📊 **Data Portfolio Hub** | 🗄️ **SQL Practice Repo** |
+| 📱 **AL JOE PHONE** | 📊 **Data Portfolio Hub** | 🗄️ **SQL Practice** |
 |:---:|:---:|:---:|
-| Mobile shop management with sales analytics | Central portfolio of dashboards & notebooks | SQL queries, CTEs, window functions |
-| `SQL` `Power BI` `Analytics` | `README` `Portfolio` | `SQL` `PostgreSQL` `MySQL` |
+| A small project — building it as I learn | Central hub for all my projects (WIP) | SQL queries I write while learning |
+| 🚧 In progress | 🚧 Just started | 🚧 Just started |
 | [View repo →](https://github.com/Joe3077/al-joe-phone-management-system) | [View repo →](https://github.com/Joe3077/data-analyst-portfolio) | [View repo →](https://github.com/Joe3077/sql-analytics) |
 
-| 📈 **Power BI Dashboards** | 📋 **Excel Analytics** | 🐍 **Python for Data** |
+| 📈 **Power BI** | 📋 **Excel** | 🐍 **Python** |
 |:---:|:---:|:---:|
-| Interactive sales & KPI dashboards | Pivot tables, VLOOKUP, what-if analysis | Pandas cleaning + Matplotlib charts |
-| `Power BI` `DAX` | `Excel` `Pivot Tables` | `Python` `Pandas` |
+| Future dashboards (planned) | Future exercises (planned) | Future notebooks (planned) |
+| ⏳ Planned | ⏳ Planned | ⏳ Planned |
 | [View repo →](https://github.com/Joe3077/power-bi-dashboards) | [View repo →](https://github.com/Joe3077/excel-analytics) | [View repo →](#) |
 
 </div>
 
-> 💡 **Each project tells a story:** What the data was → what I found → what tools I used → what the business learned. Check pinned repositories below for the full write-ups!
+> 💡 Each project will follow this learning template: **What I'm practicing → What I built → What I learned → What's next**
 
 ---
 
-## 📚 Currently Learning
+## 📖 Resources I'm Using
 
-- 🔄 **Advanced SQL** – Window Functions, CTEs, Query Optimization
-- 🔄 **Power BI DAX** – Time intelligence, advanced measures
-- 🔄 **Python for Data Analysis** – Pandas pipelines, Matplotlib/Seaborn
-- 🔄 **Statistics** – Hypothesis testing, A/B testing fundamentals
-
----
-
-## 🎓 Education & Certifications
-
-- 🎓 **B.Sc. Business Information Systems** — *(University · Expected 20XX)*
-- 📜 Add certifications here as you earn them (Google Data Analytics, Microsoft PL-300, etc.)
+- 📘 **SQL** — Mode Analytics SQL Tutorial, SQLBolt, HackerRank
+- 📗 **Excel** — Chandoo.org, ExcelJet, Microsoft Learn
+- 📕 **Power BI** — Guy in a Cube (YouTube), SQLBI.com, Microsoft Learn
+- 📙 **General** — Kaggle micro-courses, freeCodeCamp
 
 ---
 
-## 🎯 6-Month Goal
+## 🎯 12-Month Goal
 
-> **Land my first Junior Data Analyst role** by shipping 3+ strong portfolio projects, mastering SQL + Power BI, and sharpening my business storytelling.
+> Build a solid foundation in **SQL + Excel + Power BI** through 3-5 small portfolio projects, then target my first **Junior Data Analyst** role.
 
----
-
-## 💡 What I Bring to the Table
-
-| ✅ Strength | 📝 Evidence |
-|---|---|
-| **Real Project Experience** | Built AL JOE PHONE — end-to-end management system with analytics |
-| **Business Mindset** | BIS student who connects numbers to decisions, not just charts |
-| **SQL Foundations** | Comfortable with JOINs, aggregations, and subqueries |
-| **Data Visualization** | Building dashboards in Power BI that answer real business questions |
-| **Fast Learner** | Picked up Python basics in weeks; constantly shipping new work |
+**Success looks like:**
+- ✅ 3+ documented projects on GitHub with real insights
+- ✅ Comfortable writing JOINs, CTEs, and aggregations in SQL
+- ✅ Built 2-3 Power BI dashboards from real datasets
+- ✅ Can explain a dataset, clean it, and tell a story with it
 
 ---
 
@@ -137,25 +142,27 @@
 
 ---
 
-## 💬 Quote That Drives Me
+## 💬 Mindset
 
 <div align="center">
 
-> *"Without data, you're just another person with an opinion."*
-> — **W. Edwards Deming**
+> *"The expert in anything was once a beginner."*
+> — **Helen Hayes**
+
+> *"I am a beginner — and that's the most exciting place to be."*
 
 </div>
 
 ---
 
-## 📫 Let's Connect
+## 📫 Connect
 
 <div align="center">
 
-**I'm actively looking for Junior Data Analyst opportunities — let's talk!**
+**I'm a beginner in data — but I'm consistent. Open to learning opportunities, internships, or junior roles when ready.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-Drop_a_Line-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![Email](https://img.shields.io/badge/Email-Say_Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
 
 </div>
 
@@ -173,6 +180,6 @@
 
 ---
 
-**⭐ If my work resonates with you, consider starring my repos — it means a lot!**
+**⭐ If you're also learning, let's connect — we grow faster together!**
 
 </div>
